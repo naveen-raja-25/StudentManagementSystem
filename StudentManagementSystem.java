@@ -12,7 +12,7 @@ public class StudentManagementSystem {
         int choice;
 
         do {
-            System.out.println("\n===== STUDENT MANAGEMENT SYSTEM =====");
+            System.out.println("===== STUDENT MANAGEMENT SYSTEM v2.0 =====");
             System.out.println("1. Add Student");
             System.out.println("2. View Students");
             System.out.println("3. Search Student");
