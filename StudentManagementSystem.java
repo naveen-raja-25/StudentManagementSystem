@@ -13,6 +13,7 @@ public class StudentManagementSystem {
 
         do {
             System.out.println("===== STUDENT MANAGEMENT SYSTEM v2.0 =====");
+            System.out.println("Developed by Naveen!");
             System.out.println("1. Add Student");
             System.out.println("2. View Students");
             System.out.println("3. Search Student");
